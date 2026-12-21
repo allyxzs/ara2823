@@ -1,0 +1,29 @@
+# Dependencies and build output (no build step, but keep the tree clean)
+node_modules/
+dist/
+build/
+coverage/
+
+# Local chronology notes and exports — never commit
+notes/
+timelines/
+*.local.md
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temporary files
+*.log
+tmp/
+.temp/
